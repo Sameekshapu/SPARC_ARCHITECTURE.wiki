@@ -1,1 +1,1 @@
-| 1) SPARC_Intro |
+1) SPARC_Intro 
