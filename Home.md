@@ -1,4 +1,4 @@
-Welcome to the SPARC_ARCHITECTURE wiki!
+## Welcome to the SPARC_ARCHITECTURE wiki!
 
 ![Screenshot from 2024-02-08 20-32-41](https://github.com/Sameekshapu/SPARC_ARCHITECTURE/assets/109358747/022e683e-1217-4a56-bb90-762517668fdc)
 
